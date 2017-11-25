@@ -3,12 +3,12 @@
 Die Funktionsweise wird durch einen [*Endlichen Automaten*](https://de.wikipedia.org/wiki/Endlicher_Automat) (engl. [*State Machine*](https://en.wikipedia.org/wiki/Finite-state_machine)) dargestellt.
 
 Folgende Zustände sind definiert:
-* **standby (*"s"*)**: Die Kaffeemaschine hat Strom, allerdings ist sie noch nicht betriebsbereit.
-* **booting (*"bo"*)**: Die Kaffeemaschine bereitet sich auf den Betrieb vor, d.h. sie heizt sich vor (heating up).
-* **ready (*"r"*)**: Die Kaffeemaschine ist betriebsbereit und wartet auf einen User.
-* **authenticated (*"a"*)**: Ein User hat sich authentifiziert. Nun kann eine Kaffee-Taste gedrückt werden.
-* **brewing (*"br"*)**: Die Kaffeemaschine kocht Kaffee.
-* **needs_maintenance (*"nm"*)**: Die Kaffeemaschine ist nicht betriebsbereit, da der User bspw. Wasser nachfüllen muss.
+* **[standby](State_Standby) (*"s"*)**: Die Kaffeemaschine hat Strom, allerdings ist sie noch nicht betriebsbereit.
+* **[booting](State_Booting) (*"bo"*)**: Die Kaffeemaschine bereitet sich auf den Betrieb vor, d.h. sie heizt sich vor (heating up).
+* **[ready](State_Ready) (*"r"*)**: Die Kaffeemaschine ist betriebsbereit und wartet auf einen User.
+* **[authenticated](State_Autenticated) (*"a"*)**: Ein User hat sich authentifiziert. Nun kann eine Kaffee-Taste gedrückt werden.
+* **[brewing](State_Brewing) (*"br"*)**: Die Kaffeemaschine kocht Kaffee.
+* **[needs_maintenance](State_Needs_Maintenance) (*"nm"*)**: Die Kaffeemaschine ist nicht betriebsbereit, da der User bspw. Wasser nachfüllen muss.
 
 Mögliche Inputs:
 * **Power button (*"pb"*)**: Betätigung des Ein-/Aus-Buttons durch den User.
