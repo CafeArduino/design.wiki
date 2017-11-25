@@ -1,9 +1,9 @@
 # Welcome to the design wiki!
 
 * [Endlicher Automat - Kaffeemaschine](State_Machine_CM.md)
-	* [*standby*-Zustand](State_Standby.md)
-	* [*booting*-Zustand](State_Booting.md)
-	* [*ready*-Zustand](State_Ready.md)
-	* [*authenticated*-Zustand](State_Authenticated.md)
-	* [*brewing*-Zustand](State_Brewing.md)
-	* [*needs_maintenance*-Zustand](State_Needs_Maintenance.md)
+	* [*standby*-Zustand](https://github.com/CafeArduino/design/wiki/State_Standby)
+	* [*booting*-Zustand](https://github.com/CafeArduino/design/wiki/Booting_State)
+	* [*ready*-Zustand](https://github.com/CafeArduino/design/wiki/State_Ready)
+	* [*authenticated*-Zustand](https://github.com/CafeArduino/design/wiki/State_Authenticated)
+	* [*brewing*-Zustand](https://github.com/CafeArduino/design/wiki/State_Brewing)
+	* [*needs_maintenance*-Zustand](https://github.com/CafeArduino/design/wiki/State_Needs_Maintenance)
