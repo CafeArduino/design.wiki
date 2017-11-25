@@ -1,4 +1,4 @@
-#*ready*-State
+# *ready*-State
 
 Die Kaffeemaschine ist betriebsbereit und wartet auf einen User.
 

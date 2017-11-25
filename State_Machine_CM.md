@@ -6,7 +6,7 @@ Folgende Zustände sind definiert:
 * **[standby](State_Standby) (*"s"*)**: Die Kaffeemaschine hat Strom, allerdings ist sie noch nicht betriebsbereit.
 * **[booting](State_Booting) (*"bo"*)**: Die Kaffeemaschine bereitet sich auf den Betrieb vor, d.h. sie heizt sich vor (heating up).
 * **[ready](State_Ready) (*"r"*)**: Die Kaffeemaschine ist betriebsbereit und wartet auf einen User.
-* **[authenticated](State_Autenticated) (*"a"*)**: Ein User hat sich authentifiziert. Nun kann eine Kaffee-Taste gedrückt werden.
+* **[authenticated](State_Authenticated) (*"a"*)**: Ein User hat sich authentifiziert. Nun kann eine Kaffee-Taste gedrückt werden.
 * **[brewing](State_Brewing) (*"br"*)**: Die Kaffeemaschine kocht Kaffee.
 * **[needs_maintenance](State_Needs_Maintenance) (*"nm"*)**: Die Kaffeemaschine ist nicht betriebsbereit, da der User bspw. Wasser nachfüllen muss.
 
