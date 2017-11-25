@@ -1,5 +1,9 @@
-Welcome to the design wiki!
+# Welcome to the design wiki!
 
-Hier sollen im wesentlichen nur Verweise auf weitere Seiten stehen, zB für den ersten Endlichen Automaten. 
-
-
+* [Endlicher Automat - Kaffeemaschine](State_Machine_CM.md)
+	* [*standby*-Zustand](State_Standby.md)
+	* [*booting*-Zustand](State_Booting.md)
+	* [*ready*-Zustand](State_Ready.md)
+	* [*authenticated*-Zustand](State_Authenticated.md)
+	* [*brewing*-Zustand](State_Brewing.md)
+	* [*needs_maintenance*-Zustand](State_Needs_Maintenance.md)
