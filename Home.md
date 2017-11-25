@@ -1,7 +1,7 @@
 # Welcome to the design wiki!
 
 <!-- Links without file extension (otherwise the files won't be rendered by github -->
-* [Endlicher Automat - Kaffeemaschine](State_Machine_CM.md)
+* [Endlicher Automat - Kaffeemaschine](State_Machine_CM)
 	* [*standby*-Zustand](State_Standby)
 	* [*booting*-Zustand](Booting_State)
 	* [*ready*-Zustand](State_Ready)
