@@ -21,3 +21,6 @@ Mögliche Inputs:
 	* ss_false (ss_f)
 * **Authenticated input (*"ai"*)**: Eingabe vom Authentifzierungsgerät, dass sich ein User authentifiziert hat.
 * **Cancel button (*"cab"*)**: Betätigung des Cancel-Buttons (-> Verlassen des *authenticated*-Zustands).
+
+Grafische Umsetzung:
+![](https://s33.postimg.org/h4t9xxkr3/Endlicher_Automat_-_Kaffeemaschine.png)
