@@ -23,4 +23,4 @@ Mögliche Inputs:
 * **Cancel button (*"cab"*)**: Betätigung des Cancel-Buttons (-> Verlassen des *authenticated*-Zustands).
 
 Grafische Umsetzung:
-![](https://s33.postimg.org/h4t9xxkr3/Endlicher_Automat_-_Kaffeemaschine.png)
+![](https://s19.postimg.org/wqna5teab/Endlicher_Automat_-_Kaffeemaschine.png)
