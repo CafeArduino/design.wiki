@@ -5,7 +5,7 @@ Die Funktionsweise wird durch einen [*Endlichen Automaten*](https://de.wikipedia
 Folgende Zustände sind definiert:
 * **[ready](State_Ready) (*"r"*)**: Die Kaffeemaschine ist betriebsbereit und wartet auf einen User.
 * **[authenticated](State_Authenticated) (*"a"*)**: Ein User hat sich authentifiziert. Nun kann eine Kaffee-Taste gedrückt werden.
-* **[fail](State_Fail) (*"f"*)**: Die Kaffeemaschine hat Strom, allerdings ist sie noch nicht betriebsbereit.
+* **[fail](State_Fail) (*"f"*)**: Ein beliebiger Fehler ist aufgetreten.
 * **[unknown_user](State_Unknown_User) (*"uu"*)**: Ein unbekannter RFID-Token wurde bemerkt.
 * **[coffee_ready](State_Coffee_Ready) (*"cr"*)**: Ein Kaffe wird erstellt und (hoffentlich) ausgegeben. Sollte der Nutzer keinen erhalten, kann er über den Cancel-Button die Abrechnung abbrechen. 
 
