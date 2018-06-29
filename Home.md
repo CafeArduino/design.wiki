@@ -4,5 +4,6 @@
 * [Endlicher Automat - Kaffeemaschine](State_Machine_CM)
 	* [*ready*-Zustand](State_Ready)
 	* [*authenticated*-Zustand](State_Authenticated)
-	* [*brewing*-Zustand](State_Brewing)
+	* [*coffee_ready*-Zustand](State_Coffee_Ready)
 	* [*fail*-Zustand](State_Fail)
+	* [*unknown_user*-Zustand](State_Unknwon_User)
