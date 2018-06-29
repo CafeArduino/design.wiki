@@ -14,5 +14,4 @@ Mögliche Inputs:
 * **Authenticated input (*"ai"*)**: Eingabe vom Authentifzierungsmodul, dass sich ein User authentifiziert hat.
 * **Cancel button (*"cab"*)**: Betätigung des Cancel-Buttons.
 
-Grafische Umsetzung:
 ![](grafik.png)
